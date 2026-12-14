@@ -1,5 +1,5 @@
-# Zane的博客 :link: https://king16-code.github.io/Zane.github.io 
-### :page_facing_up: [1](https://king16-code.github.io/Zane.github.io/tag.html) 
+# Zane的博客 :link: https://blog.zane.qd.je
+### :page_facing_up: [1](https://blog.zane.qd.je/tag.html) 
 ### :speech_balloon: 0 
 ### :hibiscus: 11 
 ### :alarm_clock: 2026-12-12 22:05:17 
